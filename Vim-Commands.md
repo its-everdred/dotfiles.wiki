@@ -1,3 +1,4 @@
+## Search
 ### Tagbar - Overview of current file on the right
 :TagbarToggle
 

@@ -2,7 +2,8 @@
    1. Script to automatically push dotfile changes.
 1. Vim
    1. Basics + Advanced Text Manipulation
-      1. Document learnings
+      1. Document shortcuts - https://github.com/kevinweaver/dotfiles/wiki/Vim-Commands
+      1. Document basics
 1. Autocomplete 
    1. Markup
       1. HTML

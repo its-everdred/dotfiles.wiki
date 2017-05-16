@@ -1,4 +1,3 @@
-# Shopping List
 1. Dotfile syncing
    1. Script to automatically push dotfile changes.
 1. Vim

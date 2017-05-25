@@ -10,7 +10,7 @@ Ctrl+p
 <leader> + .      #fuzzy search in ctags
 
 ### ag - The silver searcher.  Used in vim via Ack!!
-<leader> + a    #fuzzy search in folder
+\<leader> + a    #fuzzy search in folder
 
 ### Easy-motion
 \\w                      -  displays words below cursor

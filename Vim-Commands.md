@@ -7,6 +7,7 @@ Ctrl+p
 
 ### Ctags - Indexes function definitions in a folder
 \<leader> + ct    #(Didnt create this yet) create tags file in current directory
+
 \<leader> + .     #fuzzy search in ctags
 
 ### ag - The silver searcher.  Used in vim via Ack!!
@@ -14,6 +15,7 @@ Ctrl+p
 
 ### Easy-motion
 \\\w                      -  displays words below cursor
+
 \\\s<any char>     -  displays instances of that char
 
 

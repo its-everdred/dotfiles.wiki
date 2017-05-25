@@ -6,8 +6,8 @@
 Ctrl+p 
 
 ### Ctags - Indexes function definitions in a folder
-<leader> + ct    #(Didnt create this yet) create tags file in current directory
-<leader> + .      #fuzzy search in ctags
+\<leader> + ct    #(Didnt create this yet) create tags file in current directory
+\<leader> + .      #fuzzy search in ctags
 
 ### ag - The silver searcher.  Used in vim via Ack!!
 \<leader> + a    #fuzzy search in folder

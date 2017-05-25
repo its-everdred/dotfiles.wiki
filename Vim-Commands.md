@@ -1,6 +1,6 @@
 # Basic Vim Commands
 
-#Plugins
+# Plugins
 ## Search Plugins
 ### Tagbar - Overview of current file on the right
 :TagbarToggle

@@ -1,9 +1,9 @@
 ## Search
-### Tagbar - Overview of current file on the right
+### Tagbar - Overiew of current file on the right
 :TagbarToggle
 
 ### Ctrl+P - Fuzzy search,  remap this to use fzf
-Ctrl+p 
+Ctrl+p
 
 ### Ctags - Indexes function definitions in a folder
 \<leader> + ct    #(Didnt create this yet) create tags file in current directory

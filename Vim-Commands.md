@@ -1,5 +1,8 @@
-## Search
-### Tagbar - Overiew of current file on the right
+# Basic Vim Commands
+
+# Plugins
+## Search Plugins
+### Tagbar - Overview of current file on the right
 :TagbarToggle
 
 ### Ctrl+P - Fuzzy search,  remap this to use fzf

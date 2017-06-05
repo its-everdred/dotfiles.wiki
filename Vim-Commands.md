@@ -11,6 +11,7 @@ Command | Description
 # Plugins
 ## Autocomplete Plugins
 ### Vim-Surround
+|
 ------- | -------------
 `cs"'`  | Type within " to change them to ' <br/>
 `ysiw""`| Type on a word to surround it with "" <br/>

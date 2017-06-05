@@ -3,7 +3,7 @@
 
 Command | Description
 ------- | -------------
-\\| My `\<leader>` Key
+\| My `<leader>` Key
 `y$`    | Yank to eol
 
 
@@ -32,19 +32,19 @@ Command | Description
 ### Ctags - Indexes function definitions in a folder
 Command | Description
 ------- | -------------
-`\<leader> + ct`|   (Didnt create this yet) Create tags file in current directory
-`\<leader> + .`|    Fuzzy search in ctags
+`<leader> + ct`|   (Didnt create this yet) Create tags file in current directory
+`<leader> + .`|    Fuzzy search in ctags
 
 ### ag - The silver searcher.  Used in vim via Ack!!
 Command | Description
 ------- | -------------
-`\<leader> + a`|    #fuzzy search in folder
+`<leader> + a`|    #fuzzy search in folder
 
 ### Easy-motion
 Command | Description
 ------- | -------------
-`\\\w`  | Displays words below cursor
-`\\\s<any char>`| Displays instances of that char
+`\\w`  | Displays words below cursor
+`\\s<any char>`| Displays instances of that char
 
 
 

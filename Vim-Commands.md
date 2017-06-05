@@ -3,7 +3,7 @@
 
 Command | Description
 ------- | -------------
-\| My `<leader>` Key
+`\`     | My `<leader>` Key
 `y$`    | Yank to eol
 
 

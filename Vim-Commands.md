@@ -3,6 +3,7 @@
 
 Command | Description
 ------- | -------------
+\\| My `\<leader>` Key
 `y$`    | Yank to eol
 
 
@@ -19,23 +20,31 @@ Command | Description
 
 ## Search Plugins
 ### Tagbar - Overview of current file on the right
-`:TagbarToggle`
+Command | Description
+------- | -------------
+`:TagbarToggle`|Show/Hide Tagbar
 
 ### Ctrl+P - Fuzzy search,  remap this to use fzf
-`Ctrl+p`
+Command | Description
+------- | -------------
+`Ctrl+p`| Opens fuzzy search
 
 ### Ctags - Indexes function definitions in a folder
-`\<leader> + ct`    #(Didnt create this yet) create tags file in current directory
-
-`\<leader> + .`     #fuzzy search in ctags
+Command | Description
+------- | -------------
+`\<leader> + ct`|   (Didnt create this yet) Create tags file in current directory
+`\<leader> + .`|    Fuzzy search in ctags
 
 ### ag - The silver searcher.  Used in vim via Ack!!
-`\<leader> + a`    #fuzzy search in folder
+Command | Description
+------- | -------------
+`\<leader> + a`|    #fuzzy search in folder
 
 ### Easy-motion
-`\\\w`                      -  displays words below cursor
-
-`\\\s<any char>`     -  displays instances of that char
+Command | Description
+------- | -------------
+`\\\w`  | Displays words below cursor
+`\\\s<any char>`| Displays instances of that char
 
 
 

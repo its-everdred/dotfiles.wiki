@@ -1,14 +1,57 @@
 # Basic Vim Commands
 ### Quick Reference
-
 Command | Description
 ------- | -------------
 `\`     | My `<leader>` Key
 `y$`    | Yank to eol
+`yt"`   | Yank til quote
 
+### Navigation
+Command | Description
+------- | -------------
+`<ctrl>d`| Down half page
+`<ctrl>u`| Up half page
+`$`   | End of line
+``   |
 
+### Commands
+Command | Description
+------- | -------------
+`:ls`   | List all open files
+`:ene`  | Open blank new file
+`:on`   | Close all windows except current
+``   |
+``   |
 
+### Windows + Tabs
+Command | Description
+------- | -------------
+`<ctrl> hjkl` | Navigate vim splits and tmux panes
+`<ctrl>w r`   | Rotate window clockwise
+``   |
+``   |
 
+### Registers
+Command | Description
+------- | -------------
+`:reg`  | View all current registers
+`"ayy`  | Yank to 'a' register
+`"ap`   | paste contents of 'a' register
+`"Ayy`  | Append yank to 'a' register
+
+### Macros
+Command | Description
+------- | -------------
+``   |
+``   |
+
+### Macros
+Command | Description
+------- | -------------
+``   |
+``   |
+
+----------------
 # Plugins
 ## Autocomplete Plugins
 ### Vim-Surround 

@@ -30,6 +30,7 @@
    1. Autosuggestions
    1. UI
       1. Fix powerline
+   1. Auto Aliases to navigate folders
 1. OSX
    1. Tiling Window Managers
       1. Amethyst

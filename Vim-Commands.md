@@ -1,10 +1,11 @@
 # Basic Vim Commands
-### Quick Reference
+### Quick Reference 
 Command | Description
 ------- | -------------
 `\`     | My `<leader>` Key
 `y$`    | Yank to eol
 `yt"`   | Yank til quote
+`yiwp`  | Yank inner word, paste!
 
 ### Navigation
 Command | Description

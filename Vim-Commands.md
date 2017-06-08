@@ -20,7 +20,7 @@ Command | Description
 `:ls`   | List all open files
 `:ene`  | Open blank new file
 `:on`   | Close all windows except current
-``   |
+`:r <file name>`   | Paste contents of file at cursor
 ``   |
 
 ### Windows + Tabs
@@ -39,13 +39,15 @@ Command | Description
 `"ap`   | paste contents of 'a' register
 `"Ayy`  | Append yank to 'a' register
 
+[asdfasdfasdf asdfasd ]
+
 ### Macros
 Command | Description
 ------- | -------------
-``   |
+`qa`   | Begin recording macro to `a` register
 ``   |
 
-### Macros
+### Section
 Command | Description
 ------- | -------------
 ``   |
@@ -54,7 +56,7 @@ Command | Description
 ----------------
 # Plugins
 ## Autocomplete Plugins
-### Vim-Surround 
+### Vim-Surround
 Command | Description
 ------- | -------------
 `cs"'`  | Type within " to change them to ' <br/>
@@ -88,6 +90,5 @@ Command | Description
 ------- | -------------
 `\\w`  | Displays words below cursor
 `\\s<any char>`| Displays instances of that char
-
 
 

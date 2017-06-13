@@ -40,8 +40,6 @@ Command | Description
 `"ap`   | paste contents of 'a' register
 `"Ayy`  | Append yank to 'a' register
 
-[asdfasdfasdf asdfasd ]
-
 ### Macros
 Command | Description
 ------- | -------------

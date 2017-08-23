@@ -21,6 +21,7 @@ Command | Description
 `:ene`  | Open blank new file
 `:on`   | Close all windows except current
 `:r <file name>`   | Paste contents of file at cursor
+`:so %`   | Loads current buffer vim configuration (reload vimrc)
 ``   |
 
 ### Windows + Tabs
@@ -91,4 +92,14 @@ Command | Description
 `\\w`  | Displays words below cursor
 `\\s<any char>`| Displays instances of that char
 
+### Vim-rspec
+Command | Description
+------- | -------------
+`\t`  | Run current spec file
+`\g`  | Run nearest spec (context etc)
 
+### Emmet
+Command | Description
+------- | -------------
+`Ctrl+y+,` | Convert highlighted value
+Ex: `div>span>a>` | <div>\n<span>\n<a href=""></a>\n</span>\n</div>

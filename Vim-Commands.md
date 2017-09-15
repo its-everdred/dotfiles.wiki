@@ -100,5 +100,5 @@ Command | Description
 ### Emmet
 Command | Description
 ------- | -------------
-`Ctrl+y+,` | Convert highlighted value
+`<Tab>` | Convert highlighted value
 Ex: `div>span>a>` | <div>\n<span>\n<a href=""></a>\n</span>\n</div>

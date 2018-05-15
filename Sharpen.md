@@ -1,14 +1,22 @@
-1. Fixes
+1. Top Priority
+   1.  CTags
+       1.  Or an equivelant solution to finding method definitions
+   1. Neovim
+1. Bugs
+   1. Fix bug where hovering over \a search auto-opens the file after a few seconds
+   1. Fix lag from larger files
    1. Fix powerline in vim
+1. Dotfiles
    1. Finish dotfile install script
-1. Dotfile syncing
    1. Script to automatically push dotfile changes.
    1. Remove periods from dotfiles.
+1. iTerm
+   1. Look into alternatives
+   1. Split text highlight on vim and tmux splits
 1. Vim
    1. **Basics + Advanced Text Manipulation**
       1. Document shortcuts - https://github.com/kevinweaver/dotfiles/wiki/Vim-Commands
       1. Document basics
-   1. Autodelete whitespace
 1. Autocomplete
    1. Markup
       1. Emmet
@@ -28,10 +36,6 @@
          1. Rails specific?
          1. Folder specific?
       1. Search
-         1. ag
-         1. fzf
-         1. Ctrl+p
-            1. See why this takes forever
          1. Easy-motion
          1. Ctags - https://andrew.stwrt.ca/posts/vim-ctags/
             1. Add automation for running this
@@ -42,8 +46,5 @@
    1. Autosuggestions
    1. UI
    1. Auto Aliases to navigate folders
-1. OSX
-   1. Tiling Window Managers
-      1. KWM + KHD
 1. Keyboard
    1. Switch to config

@@ -77,8 +77,10 @@ Command | Description
 ### Ctags - Indexes function definitions in a folder
 Command | Description
 ------- | -------------
-`<leader> + ct`|   (Didnt create this yet) Create tags file in current directory
-`<leader> + .`|    Fuzzy search in ctags
+`<leader> + c`  |   Create tags file in current directory
+`<leader> + .`  |   Fuzzy search in ctags
+`<leader> + ]`  |   Find function definition
+`<leader> + [`  |   Return back to function use (up the tree)
 
 ### ag - The silver searcher.  Used in vim via Ack!!
 Command | Description

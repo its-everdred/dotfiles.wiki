@@ -6,6 +6,8 @@ Command | Description
 `y$`    | Yank to eol
 `yt"`   | Yank til quote
 `yiwp`  | Yank inner word, paste!
+`:80,82co .` | copy line's 80-82 and paste at cursor
+
 
 ### Navigation
 Command | Description
@@ -102,5 +104,5 @@ Command | Description
 ### Emmet
 Command | Description
 ------- | -------------
-`Ctrl+y+,` | Convert highlighted value
+`<Tab>` | Convert highlighted value
 Ex: `div>span>a>` | <div>\n<span>\n<a href=""></a>\n</span>\n</div>
